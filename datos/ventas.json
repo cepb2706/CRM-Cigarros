@@ -1,6 +1,6 @@
 {
-  "exportado": "2026-11-30T06:39:20.930Z",
-  "pub": "2026-11-30T06:39:20.930Z",
+  "exportado": "2026-11-30T06:58:46.848Z",
+  "pub": "2026-11-30T06:58:46.848Z",
   "tomb": [
     "mwb9kip71c64",
     "mwcqs857mhlp",
@@ -56,7 +56,7 @@
       "id": "mwb7w3kij1ey",
       "f": "2026-11-10T21:43:47.727Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6s2o0kx",
@@ -85,7 +85,7 @@
       "tb": 1100,
       "tv": 999.5,
       "anu": false,
-      "u": 1794674185921,
+      "u": 1796021718531,
       "cod": "V000001"
     },
     {
@@ -154,7 +154,7 @@
       "id": "mwbasamu0h59",
       "f": "2026-11-10T23:04:49.107Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -183,14 +183,14 @@
       "tb": 1100,
       "tv": 999.5,
       "anu": false,
-      "u": 1794674185935,
+      "u": 1796021718540,
       "cod": "V000004"
     },
     {
       "id": "mwcbgrk27mbl",
       "f": "2026-11-11T16:11:36.939Z",
       "cid": "mwcbgrjjghvk",
-      "cn": "Yuri planta",
+      "cn": "Yuri planta EDF 1",
       "items": [
         {
           "pid": "mwapl6s2o0kx",
@@ -218,14 +218,14 @@
       "tb": 1100,
       "tv": 999.5,
       "anu": false,
-      "u": 1794542139177,
+      "u": 1796021588787,
       "cod": "V000005"
     },
     {
       "id": "mwcp9zx575rs",
       "f": "2026-11-11T22:38:15.832Z",
       "cid": "mwcbgrjjghvk",
-      "cn": "Yuri planta",
+      "cn": "Yuri planta EDF 1",
       "items": [
         {
           "pid": "mwapl6s2o0kx",
@@ -253,7 +253,7 @@
       "tb": 1074.59,
       "tv": 988.105,
       "anu": false,
-      "u": 1794542139187,
+      "u": 1796021588808,
       "cod": "V000006"
     },
     {
@@ -477,7 +477,7 @@
       "id": "mwgmos1h44yo",
       "f": "2026-11-14T16:36:51.315Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -503,7 +503,7 @@
       "mon": "BS",
       "mo": 200,
       "tc": 989.395,
-      "u": 1794674211317,
+      "u": 1796021718550,
       "cod": "V000012"
     },
     {
@@ -548,7 +548,7 @@
       "id": "mwifibzno8kk",
       "f": "2026-11-15T22:51:25.617Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -579,7 +579,7 @@
       "tb": 1076.88,
       "tv": 994.25,
       "anu": false,
-      "u": 1794926807588,
+      "u": 1796021718559,
       "cod": "V000014"
     },
     {
@@ -690,7 +690,7 @@
       "id": "mwjzf5b3uxw7",
       "f": "2026-11-17T00:56:35.480Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -716,14 +716,14 @@
       "mon": "BS",
       "mo": 500,
       "tc": 995.4449999999999,
-      "u": 1794876995487,
+      "u": 1796021660481,
       "cod": "V000018"
     },
     {
       "id": "mwkzs1kby7fx",
       "f": "2026-11-17T17:54:23.336Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -749,14 +749,14 @@
       "mon": "BS",
       "mo": 600,
       "tc": 995.4449999999999,
-      "u": 1794938063352,
+      "u": 1796021718568,
       "cod": "V000019"
     },
     {
       "id": "mwl09nnkg3q0",
       "f": "2026-11-17T18:08:05.119Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -787,14 +787,14 @@
       "tb": 1072.3,
       "tv": 994.025,
       "anu": false,
-      "u": 1795052567751,
+      "u": 1796021660502,
       "cod": "V000020"
     },
     {
       "id": "mwmvwlmd1pqk",
       "f": "2026-11-19T01:41:29.844Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -820,14 +820,14 @@
       "mon": "BS",
       "mo": 500,
       "tc": 994.025,
-      "u": 1795052489846,
+      "u": 1796021660512,
       "cod": "V000021"
     },
     {
       "id": "mwo3busxgv58",
       "f": "2026-11-19T21:57:05.071Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -858,7 +858,7 @@
       "tb": 1073.97,
       "tv": 995.31,
       "anu": false,
-      "u": 1795464161264,
+      "u": 1796021718577,
       "cod": "V000022"
     },
     {
@@ -903,7 +903,7 @@
       "id": "mwq4ehie06ld",
       "f": "2026-11-21T08:02:39.781Z",
       "cid": "mwcbgrjjghvk",
-      "cn": "Yuri planta",
+      "cn": "Yuri planta EDF 1",
       "items": [
         {
           "pid": "mwapl6s2o0kx",
@@ -925,14 +925,14 @@
       "tb": 1063.83,
       "tv": 991.3,
       "anu": false,
-      "u": 1795248159782,
+      "u": 1796021588818,
       "cod": "V000024"
     },
     {
       "id": "mwqjno34814m",
       "f": "2026-11-21T15:09:42.447Z",
       "cid": "mwcbgrjjghvk",
-      "cn": "Yuri planta",
+      "cn": "Yuri planta EDF 1",
       "items": [
         {
           "pid": "mwapl6s2o0kx",
@@ -954,14 +954,14 @@
       "tb": 1063.83,
       "tv": 991.3,
       "anu": false,
-      "u": 1795273782449,
+      "u": 1796021588827,
       "cod": "V000025"
     },
     {
       "id": "mwr1slfnxdkl",
       "f": "2026-11-21T23:37:25.379Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -987,7 +987,7 @@
       "mon": "BS",
       "mo": 500,
       "tc": 1000.6949999999999,
-      "u": 1795304245379,
+      "u": 1796021660521,
       "cod": "V000026"
     },
     {
@@ -1032,7 +1032,7 @@
       "id": "mwsitbjiby22",
       "f": "2026-11-23T00:21:38.859Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -1054,14 +1054,14 @@
       "tb": 1082.62,
       "tv": 1000.6949999999999,
       "anu": true,
-      "u": 1795434273819,
+      "u": 1796021660530,
       "cod": "V000028"
     },
     {
       "id": "mwt7859gsikb",
       "f": "2026-11-23T11:45:01.346Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -1092,7 +1092,7 @@
       "tb": 1082.62,
       "tv": 1000.6949999999999,
       "anu": false,
-      "u": 1795855995245,
+      "u": 1796021660539,
       "cod": "V000029"
     },
     {
@@ -1132,7 +1132,7 @@
       "id": "mwtp16405g5p",
       "f": "2026-11-23T20:03:28.941Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -1154,14 +1154,14 @@
       "tb": 1102.58,
       "tv": 1010.675,
       "anu": true,
-      "u": 1795482386496,
+      "u": 1796021718586,
       "cod": "V000031"
     },
     {
       "id": "mwtzv9bzslrf",
       "f": "2026-11-24T01:06:48.958Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -1200,14 +1200,14 @@
       "tb": 1102.58,
       "tv": 1010.675,
       "anu": false,
-      "u": 1795562704975,
+      "u": 1796021718595,
       "cod": "V000032"
     },
     {
       "id": "mwvbnnxw86g3",
       "f": "2026-11-24T23:24:36.211Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -1238,7 +1238,7 @@
       "tb": 1098.42,
       "tv": 1009.1200000000001,
       "anu": false,
-      "u": 1795562705019,
+      "u": 1796021718605,
       "cod": "V000033"
     },
     {
@@ -1246,7 +1246,7 @@
       "cod": "V000040",
       "f": "2026-11-26T20:02:29.195Z",
       "cid": "mwcbgrjjghvk",
-      "cn": "Yuri planta",
+      "cn": "Yuri planta EDF 1",
       "items": [
         {
           "pid": "mwapl6s2o0kx",
@@ -1268,13 +1268,13 @@
       "tb": 1112.01,
       "tv": 1015.915,
       "anu": false,
-      "u": 1795723350022
+      "u": 1796021588840
     },
     {
       "id": "mwww1nzshu10",
       "f": "2026-11-26T01:43:07.960Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -1305,7 +1305,7 @@
       "tb": 1112.01,
       "tv": 1015.915,
       "anu": false,
-      "u": 1795807263702,
+      "u": 1796021718614,
       "cod": "V000034"
     },
     {
@@ -1351,7 +1351,7 @@
       "cod": "V000037",
       "f": "2026-11-27T19:18:41.651Z",
       "cid": "mwb7w3kf1b6x",
-      "cn": "Zulay",
+      "cn": "Zulay EDF 3",
       "items": [
         {
           "pid": "mwapl6ptqdrd",
@@ -1382,14 +1382,14 @@
       "tb": 1082.22,
       "tv": 1004.29,
       "anu": false,
-      "u": 1795807263736
+      "u": 1796021718623
     },
     {
       "id": "mx069stb5ud8",
       "cod": "V000039",
       "f": "2026-11-28T08:52:40.507Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -1415,14 +1415,14 @@
       "mon": "BS",
       "mo": 500,
       "tc": 1007.0050000000001,
-      "u": 1795855962143
+      "u": 1796021660548
     },
     {
       "id": "mx17vutr880s",
       "cod": "V000041",
       "f": "2026-11-29T02:25:35.623Z",
       "cid": "mwjzf5ax8afi",
-      "cn": "Jhon Smith",
+      "cn": "Jhon Smith EDF 3",
       "items": [
         {
           "pid": "mwapl6qs9qeo",
@@ -1444,7 +1444,7 @@
       "tb": 1087.65,
       "tv": 1007.0050000000001,
       "anu": false,
-      "u": 1795919136975
+      "u": 1796021660557
     },
     {
       "id": "mx2k6kmnlxsr",
@@ -1494,53 +1494,93 @@
   "cli": [
     {
       "id": "mwb7vqgahlni",
-      "n": "Nerza"
+      "n": "Nerza",
+      "td": "V",
+      "doc": "",
+      "tel": "04149041099",
+      "dir": "Vista Hermosa",
+      "u": 1796021755770
     },
     {
       "id": "mwb7w3kf1b6x",
-      "n": "Zulay"
+      "n": "Zulay EDF 3",
+      "td": "V",
+      "doc": "",
+      "tel": "04129837640",
+      "dir": "Ciudad Mariche",
+      "u": 1796021718503
     },
     {
       "id": "mwb7wv0p80gt",
-      "n": "Carlos tocayo"
+      "n": "Carlos tocayo",
+      "td": "V",
+      "doc": "",
+      "tel": "04242340614",
+      "dir": "Invasión ciudad mariche",
+      "u": 1796021862835
     },
     {
       "id": "mwcbgrjjghvk",
-      "n": "Yuri planta"
+      "n": "Yuri planta EDF 1",
+      "td": "V",
+      "doc": "",
+      "tel": "04242944504",
+      "dir": "Ciudad mariche",
+      "u": 1796021588759
     },
     {
       "id": "mwcrq92ho6lz",
       "n": "Marielis EDF 1",
-      "u": 1794448925154
+      "u": 1796021860761,
+      "td": "V",
+      "doc": "",
+      "tel": "04142861370",
+      "dir": "Ciudad Mariche"
     },
     {
       "id": "mwione6d3x73",
       "n": "Rony",
-      "u": 1794798438278
+      "u": 1796021806859,
+      "td": "V",
+      "doc": "",
+      "tel": "04144664790",
+      "dir": "Sin dirección es un mantenido sin hogar"
     },
     {
       "id": "mwionj14om99",
       "n": "Pedro",
-      "u": 1795304013282
+      "u": 1796021891049,
+      "td": "V",
+      "doc": "",
+      "tel": "",
+      "dir": "Ciudad Mariche"
     },
     {
       "id": "mwjzf5ax8afi",
-      "n": "Jhon Smith",
-      "u": 1794876995482
+      "n": "Jhon Smith EDF 3",
+      "u": 1796021660455,
+      "td": "V",
+      "doc": "",
+      "tel": "04142760907",
+      "dir": "Ciudad Mariche"
     },
     {
       "id": "mwtnvmfb8zga",
       "n": "Junior alcantara",
-      "u": 1795462360742
+      "u": 1796021876027,
+      "td": "V",
+      "doc": "",
+      "tel": "",
+      "dir": "La dolorita lira"
     },
     {
       "id": "mx2k6k6q5nzq",
       "n": "Daymar",
       "td": "V",
       "doc": "",
-      "tel": "",
+      "tel": "04241879695",
       "dir": "Las tapias",
-      "u": 1796000257971
+      "u": 1796021864792
     }
   ],
   "gasto": [
