@@ -1,6 +1,6 @@
 {
-  "exportado": "2026-12-04T07:44:48.068Z",
-  "pub": "2026-12-04T07:44:48.068Z",
+  "exportado": "2026-12-04T14:37:13.872Z",
+  "pub": "2026-12-04T14:37:13.872Z",
   "tomb": [
     "mwb9kip71c64",
     "mwcqs857mhlp",
@@ -44,7 +44,9 @@
     "mx5icr3zp2es",
     "mx4pm89sd5gu",
     "mwb43elgh0lp",
-    "mwb7vqgh746z"
+    "mwb7vqgh746z",
+    "mx8z8y4a3d3y",
+    "mx8z8y3iev56"
   ],
   "alias": {
     "mway0iee4nbs": "mwapl6pmws6z",
@@ -92,7 +94,7 @@
       "sub": "CIGARRILLOS",
       "mar": "BELMONT",
       "tip": "CIGARROS",
-      "u": 1795760662532
+      "u": 1796389228466
     },
     {
       "id": "mwapl6qbekdq",
@@ -143,7 +145,7 @@
       "sub": "CIGARRILLOS",
       "mar": "LUCKY",
       "tip": "CIGARROS",
-      "u": 1796130134397
+      "u": 1796355323748
     },
     {
       "id": "mwapl6r5dfhs",
@@ -903,6 +905,24 @@
       "f": "2026-12-04T03:25:06.380Z",
       "m": "Error de conteo",
       "u": 1796354706380
+    },
+    {
+      "id": "mx8ftcnq0fsq",
+      "pid": "mwapl6ptqdrd",
+      "t": "a",
+      "q": 1,
+      "f": "2026-12-04T03:42:00.278Z",
+      "m": "Error de conteo",
+      "u": 1796355720279
+    },
+    {
+      "id": "mx8fud56tshc",
+      "pid": "mwapl6qbekdq",
+      "t": "a",
+      "q": -20,
+      "f": "2026-12-04T03:42:47.562Z",
+      "m": "Conteo inicial",
+      "u": 1796355767562
     }
   ],
   "compra": [
