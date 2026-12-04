@@ -1,6 +1,6 @@
 {
-  "exportado": "2026-12-04T03:08:30.677Z",
-  "pub": "2026-12-04T03:08:30.677Z",
+  "exportado": "2026-12-04T03:32:46.367Z",
+  "pub": "2026-12-04T03:32:46.367Z",
   "tomb": [
     "mwb9kip71c64",
     "mwcqs857mhlp",
@@ -24,8 +24,41 @@
     "mwtp164ro6s7",
     "mwr2joxbhlma",
     "mwr2gpaf6hjc",
-    "mx42rnx9xqsm"
+    "mx42rnx9xqsm",
+    "mway0iee4nbs",
+    "mway0ieh55mh",
+    "mway0iek72jx",
+    "mway0iel6vt0",
+    "mway0ienvkwy",
+    "mway0iepbqwi",
+    "mway0ieqpra9",
+    "mway0iesspwi",
+    "mway0ieut6kr",
+    "mwb7vqgahlni",
+    "mwb7wv0p80gt",
+    "mx4pi94y2azu",
+    "mx4pi9h7oanm",
+    "mx4pi948vk9u",
+    "mx4pi9h4i2yr",
+    "mwb435drq01h",
+    "mx5icr3zp2es",
+    "mx4pm89sd5gu",
+    "mwb43elgh0lp",
+    "mwb7vqgh746z"
   ],
+  "alias": {
+    "mway0iee4nbs": "mwapl6pmws6z",
+    "mway0ieh55mh": "mwapl6ptqdrd",
+    "mway0iek72jx": "mwapl6qbekdq",
+    "mway0iel6vt0": "mwapl6qj7ahc",
+    "mway0ienvkwy": "mwapl6qs9qeo",
+    "mway0iepbqwi": "mwapl6r5dfhs",
+    "mway0ieqpra9": "mwapl6rgrsoe",
+    "mway0iesspwi": "mwapl6rruhy5",
+    "mway0ieut6kr": "mwapl6s2o0kx",
+    "mwb7vqgahlni": "mwb42qw2xdqr",
+    "mwb7wv0p80gt": "mwb435dp5cql"
+  },
   "cfg": [
     {
       "id": "rates",
