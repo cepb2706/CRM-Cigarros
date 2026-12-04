@@ -1,6 +1,6 @@
 {
-  "exportado": "2026-12-04T03:08:30.677Z",
-  "pub": "2026-12-04T03:08:30.677Z",
+  "exportado": "2026-12-04T03:32:46.367Z",
+  "pub": "2026-12-04T03:32:46.367Z",
   "tomb": [
     "mwb9kip71c64",
     "mwcqs857mhlp",
@@ -24,13 +24,46 @@
     "mwtp164ro6s7",
     "mwr2joxbhlma",
     "mwr2gpaf6hjc",
-    "mx42rnx9xqsm"
+    "mx42rnx9xqsm",
+    "mway0iee4nbs",
+    "mway0ieh55mh",
+    "mway0iek72jx",
+    "mway0iel6vt0",
+    "mway0ienvkwy",
+    "mway0iepbqwi",
+    "mway0ieqpra9",
+    "mway0iesspwi",
+    "mway0ieut6kr",
+    "mwb7vqgahlni",
+    "mwb7wv0p80gt",
+    "mx4pi94y2azu",
+    "mx4pi9h7oanm",
+    "mx4pi948vk9u",
+    "mx4pi9h4i2yr",
+    "mwb435drq01h",
+    "mx5icr3zp2es",
+    "mx4pm89sd5gu",
+    "mwb43elgh0lp",
+    "mwb7vqgh746z"
   ],
+  "alias": {
+    "mway0iee4nbs": "mwapl6pmws6z",
+    "mway0ieh55mh": "mwapl6ptqdrd",
+    "mway0iek72jx": "mwapl6qbekdq",
+    "mway0iel6vt0": "mwapl6qj7ahc",
+    "mway0ienvkwy": "mwapl6qs9qeo",
+    "mway0iepbqwi": "mwapl6r5dfhs",
+    "mway0ieqpra9": "mwapl6rgrsoe",
+    "mway0iesspwi": "mwapl6rruhy5",
+    "mway0ieut6kr": "mwapl6s2o0kx",
+    "mwb7vqgahlni": "mwb42qw2xdqr",
+    "mwb7wv0p80gt": "mwb435dp5cql"
+  },
   "venta": [
     {
       "id": "mwb7vqgel9tt",
       "f": "2026-11-10T21:43:30.730Z",
-      "cid": "mwb7vqgahlni",
+      "cid": "mwb42qw2xdqr",
       "cn": "Nerza",
       "items": [
         {
@@ -50,8 +83,11 @@
       "to": 899,
       "tb": 1100,
       "tv": 999.5,
-      "anu": false,
-      "cod": "V000000"
+      "anu": true,
+      "cod": "V000000",
+      "anuMotivo": "Esta duplicado",
+      "anuF": "2026-12-04T03:31:52.491Z",
+      "u": 1796355112491
     },
     {
       "id": "mwb7w3kij1ey",
@@ -92,7 +128,7 @@
     {
       "id": "mwb7wv0s9way",
       "f": "2026-11-10T21:44:23.305Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -510,7 +546,7 @@
     {
       "id": "mwicpw984jyh",
       "f": "2026-11-15T21:33:19.626Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -652,7 +688,7 @@
     {
       "id": "mwjuu4tfql0t",
       "f": "2026-11-16T22:48:16.608Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -865,7 +901,7 @@
     {
       "id": "mwo61zao23df",
       "f": "2026-11-19T23:13:23.183Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -994,7 +1030,7 @@
     {
       "id": "mwsinwpr00l4",
       "f": "2026-11-23T00:17:26.365Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -1312,7 +1348,7 @@
     {
       "id": "mwww29am49u1",
       "f": "2026-11-26T01:43:35.566Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -1544,7 +1580,7 @@
       "id": "mx427fqmk2w3",
       "cod": "V000044",
       "f": "2026-12-01T02:09:56.503Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -1576,7 +1612,7 @@
       "cn": "nerza",
       "items": [
         {
-          "pid": "mway0iee4nbs",
+          "pid": "mwapl6pmws6z",
           "n": "consul",
           "pres": "c",
           "q": 1,
@@ -1602,7 +1638,7 @@
       "cn": "carlos tocayo",
       "items": [
         {
-          "pid": "mway0iek72jx",
+          "pid": "mwapl6qbekdq",
           "n": "universal",
           "pres": "c",
           "q": 1,
@@ -1618,8 +1654,11 @@
       "to": 899,
       "tb": 1100,
       "tv": 999.5,
-      "anu": false,
-      "cod": "V000046"
+      "anu": true,
+      "cod": "V000046",
+      "anuMotivo": "Esta duplicado",
+      "anuF": "2026-12-04T03:28:05.458Z",
+      "u": 1796354885459
     },
     {
       "id": "mwb43elg0d9f",
@@ -1628,7 +1667,7 @@
       "cn": "zulay",
       "items": [
         {
-          "pid": "mway0ieut6kr",
+          "pid": "mwapl6s2o0kx",
           "n": "pall mall",
           "pres": "u",
           "q": 3,
@@ -1644,8 +1683,11 @@
       "to": 899,
       "tb": 1100,
       "tv": 999.5,
-      "anu": false,
-      "cod": "V000047"
+      "anu": true,
+      "cod": "V000047",
+      "anuMotivo": "Ya está duplicado",
+      "anuF": "2026-12-04T03:31:05.442Z",
+      "u": 1796355065442
     },
     {
       "id": "mx5iflonck1q",
@@ -1677,19 +1719,27 @@
           "mon": "BS",
           "mo": 420,
           "tc": 993.875
+        },
+        {
+          "f": "2026-12-04T03:30:04.609Z",
+          "m": 100,
+          "t": "efb",
+          "mon": "BS",
+          "mo": 100,
+          "tc": 998.8800000000001
         }
       ],
       "to": 930,
       "tb": 1057.75,
       "tv": 993.875,
       "anu": false,
-      "u": 1796178759629
+      "u": 1796355004611
     },
     {
       "id": "mx6jcfe275qq",
       "cod": "V000049",
       "f": "2026-12-02T19:45:15.556Z",
-      "cid": "mwb7wv0p80gt",
+      "cid": "mwb435dp5cql",
       "cn": "Carlos tocayo",
       "items": [
         {
@@ -1717,15 +1767,6 @@
   ],
   "cli": [
     {
-      "id": "mwb7vqgahlni",
-      "n": "Nerza",
-      "td": "V",
-      "doc": "",
-      "tel": "04149041099",
-      "dir": "Vista Hermosa",
-      "u": 1796021755770
-    },
-    {
       "id": "mwb7w3kf1b6x",
       "n": "Zulay EDF 3",
       "td": "V",
@@ -1733,15 +1774,6 @@
       "tel": "04129837640",
       "dir": "Ciudad Mariche",
       "u": 1796021718503
-    },
-    {
-      "id": "mwb7wv0p80gt",
-      "n": "Carlos tocayo",
-      "td": "V",
-      "doc": "",
-      "tel": "04242340614",
-      "dir": "Invasión ciudad mariche",
-      "u": 1796021862835
     },
     {
       "id": "mwcbgrjjghvk",
@@ -1897,28 +1929,6 @@
       "src": "pm",
       "mon": "BS",
       "u": 1796075630903
-    },
-    {
-      "id": "mx4pm89sd5gu",
-      "f": "2026-12-01T16:00:00.000Z",
-      "m": 30213.8,
-      "c": "reponer saldo de la ultima compra de lucky nova",
-      "src": "dol",
-      "mon": "USD",
-      "mo": 30.4,
-      "tc": 993.875,
-      "u": 1796130319456
-    },
-    {
-      "id": "mx5icr3zp2es",
-      "f": "2026-12-02T02:29:46.174Z",
-      "m": 30213.8,
-      "c": "reponer saldo de la ultima compra de lucky nova",
-      "src": "dol",
-      "mon": "USD",
-      "mo": 30.4,
-      "tc": 993.875,
-      "u": 1796178586175
     }
   ]
 }
