@@ -1,6 +1,6 @@
 {
-  "exportado": "2026-12-04T03:08:30.677Z",
-  "pub": "2026-12-04T03:08:30.677Z",
+  "exportado": "2026-12-04T03:32:46.367Z",
+  "pub": "2026-12-04T03:32:46.367Z",
   "tomb": [
     "mwb9kip71c64",
     "mwcqs857mhlp",
@@ -24,8 +24,41 @@
     "mwtp164ro6s7",
     "mwr2joxbhlma",
     "mwr2gpaf6hjc",
-    "mx42rnx9xqsm"
+    "mx42rnx9xqsm",
+    "mway0iee4nbs",
+    "mway0ieh55mh",
+    "mway0iek72jx",
+    "mway0iel6vt0",
+    "mway0ienvkwy",
+    "mway0iepbqwi",
+    "mway0ieqpra9",
+    "mway0iesspwi",
+    "mway0ieut6kr",
+    "mwb7vqgahlni",
+    "mwb7wv0p80gt",
+    "mx4pi94y2azu",
+    "mx4pi9h7oanm",
+    "mx4pi948vk9u",
+    "mx4pi9h4i2yr",
+    "mwb435drq01h",
+    "mx5icr3zp2es",
+    "mx4pm89sd5gu",
+    "mwb43elgh0lp",
+    "mwb7vqgh746z"
   ],
+  "alias": {
+    "mway0iee4nbs": "mwapl6pmws6z",
+    "mway0ieh55mh": "mwapl6ptqdrd",
+    "mway0iek72jx": "mwapl6qbekdq",
+    "mway0iel6vt0": "mwapl6qj7ahc",
+    "mway0ienvkwy": "mwapl6qs9qeo",
+    "mway0iepbqwi": "mwapl6r5dfhs",
+    "mway0ieqpra9": "mwapl6rgrsoe",
+    "mway0iesspwi": "mwapl6rruhy5",
+    "mway0ieut6kr": "mwapl6s2o0kx",
+    "mwb7vqgahlni": "mwb42qw2xdqr",
+    "mwb7wv0p80gt": "mwb435dp5cql"
+  },
   "prod": [
     {
       "id": "mwapl6pmws6z",
@@ -179,150 +212,6 @@
       "mar": "PALL MALL",
       "tip": "CIGARROS",
       "u": 1795760748093
-    },
-    {
-      "id": "mway0iee4nbs",
-      "n": "consul",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 1.43,
-      "mg": 1.5,
-      "pm": 120,
-      "min": 1.25,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0ieh55mh",
-      "n": "belmont",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 2.64,
-      "mg": 1.4,
-      "pm": 200,
-      "min": 1.25,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0iek72jx",
-      "n": "universal",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 1.71,
-      "mg": 1.4,
-      "pm": 140,
-      "min": 1,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0iel6vt0",
-      "n": "lucky red",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 2.81,
-      "mg": 1.2,
-      "pm": 180,
-      "min": 0.5,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0ienvkwy",
-      "n": "lucky nova",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 3.04,
-      "mg": 1.4,
-      "pm": 250,
-      "min": 1.25,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0iepbqwi",
-      "n": "lucky cosmic",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 3.04,
-      "mg": 1.4,
-      "pm": 250,
-      "min": 1.25,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0ieqpra9",
-      "n": "viceroy",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 1.63,
-      "mg": 1.2,
-      "pm": 100,
-      "min": 0.5,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0iesspwi",
-      "n": "belmont pequeño",
-      "sz": "pequeño",
-      "upc": 10,
-      "cpb": 12,
-      "cu": 1.38,
-      "mg": 1.3,
-      "pm": 200,
-      "min": 1.25,
-      "on": false,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
-    },
-    {
-      "id": "mway0ieut6kr",
-      "n": "pall mall",
-      "sz": "grande",
-      "upc": 20,
-      "cpb": 10,
-      "cu": 0.83,
-      "mg": 1.5,
-      "pm": 80,
-      "min": 1.25,
-      "on": true,
-      "lin": "TABACOS Y SUCEDANEOS",
-      "sub": "CIGARRILLOS",
-      "mar": "",
-      "tip": "CIGARROS"
     }
   ],
   "mov": [
@@ -388,14 +277,6 @@
       "f": "2026-11-10T21:42:44.842Z",
       "m": "Conteo inicial",
       "cb": 2201.2015
-    },
-    {
-      "id": "mwb7vqgh746z",
-      "pid": "mwapl6pmws6z",
-      "t": "v",
-      "q": -20,
-      "f": "2026-11-10T21:43:30.730Z",
-      "ref": "mwb7vqgel9tt"
     },
     {
       "id": "mwb7w3kjke2p",
@@ -837,7 +718,7 @@
     },
     {
       "id": "mwb40az7ppel",
-      "pid": "mway0iee4nbs",
+      "pid": "mwapl6pmws6z",
       "t": "a",
       "q": 131,
       "f": "2026-11-10T19:55:05.491Z",
@@ -846,7 +727,7 @@
     },
     {
       "id": "mwb40ksjbhpo",
-      "pid": "mway0ieh55mh",
+      "pid": "mwapl6ptqdrd",
       "t": "a",
       "q": 35,
       "f": "2026-11-10T19:55:18.211Z",
@@ -855,7 +736,7 @@
     },
     {
       "id": "mwb40up9ra6j",
-      "pid": "mway0iek72jx",
+      "pid": "mwapl6qbekdq",
       "t": "a",
       "q": 60,
       "f": "2026-11-10T19:55:31.053Z",
@@ -864,7 +745,7 @@
     },
     {
       "id": "mwb413r76t1k",
-      "pid": "mway0iel6vt0",
+      "pid": "mwapl6qj7ahc",
       "t": "a",
       "q": 8,
       "f": "2026-11-10T19:55:42.787Z",
@@ -873,7 +754,7 @@
     },
     {
       "id": "mwb41apx3lmc",
-      "pid": "mway0ienvkwy",
+      "pid": "mwapl6qs9qeo",
       "t": "a",
       "q": 45,
       "f": "2026-11-10T19:55:51.813Z",
@@ -882,7 +763,7 @@
     },
     {
       "id": "mwb41j4pmowj",
-      "pid": "mway0ieqpra9",
+      "pid": "mwapl6rgrsoe",
       "t": "a",
       "q": 5,
       "f": "2026-11-10T19:56:02.713Z",
@@ -891,7 +772,7 @@
     },
     {
       "id": "mwb41s9zmhtw",
-      "pid": "mway0ieut6kr",
+      "pid": "mwapl6s2o0kx",
       "t": "a",
       "q": 59,
       "f": "2026-11-10T19:56:14.566Z",
@@ -900,47 +781,11 @@
     },
     {
       "id": "mwb42qw5si23",
-      "pid": "mway0iee4nbs",
+      "pid": "mwapl6pmws6z",
       "t": "v",
       "q": -20,
       "f": "2026-11-10T19:56:59.426Z",
       "ref": "mwb42qw4y7yi"
-    },
-    {
-      "id": "mwb435drq01h",
-      "pid": "mway0iek72jx",
-      "t": "v",
-      "q": -20,
-      "f": "2026-11-10T19:57:18.204Z",
-      "ref": "mwb435dq77rv"
-    },
-    {
-      "id": "mwb43elgh0lp",
-      "pid": "mway0ieut6kr",
-      "t": "v",
-      "q": -3,
-      "f": "2026-11-10T19:57:30.146Z",
-      "ref": "mwb43elg0d9f"
-    },
-    {
-      "id": "mx4pi94y2azu",
-      "pid": "mwapl6qs9qeo",
-      "t": "c",
-      "q": 200,
-      "cb": 28272,
-      "f": "2026-12-01T13:02:12.047Z",
-      "ref": "mx4pi948vk9u",
-      "u": 1796130133954
-    },
-    {
-      "id": "mx4pi9h7oanm",
-      "pid": "mwapl6qs9qeo",
-      "t": "c",
-      "q": 200,
-      "cb": 28272,
-      "f": "2026-12-01T13:02:13.769Z",
-      "ref": "mx4pi9h4i2yr",
-      "u": 1796130134395
     },
     {
       "id": "mx5iflq8xn60",
@@ -968,6 +813,96 @@
       "f": "2026-12-02T19:45:15.556Z",
       "ref": "mx6jcfe275qq",
       "u": 1796240716819
+    },
+    {
+      "id": "mx8f0lc6fbxi",
+      "pid": "mwapl6ptqdrd",
+      "t": "a",
+      "q": -38,
+      "f": "2026-12-04T03:19:38.501Z",
+      "m": "Error de conteo",
+      "u": 1796354378502
+    },
+    {
+      "id": "mx8f1vjz737m",
+      "pid": "mwapl6pmws6z",
+      "t": "a",
+      "q": -111,
+      "f": "2026-12-04T03:20:38.398Z",
+      "m": "Error de conteo",
+      "u": 1796354438399
+    },
+    {
+      "id": "mx8f3en0js6k",
+      "pid": "mwapl6qs9qeo",
+      "t": "a",
+      "q": 355,
+      "f": "2026-12-04T03:21:49.787Z",
+      "m": "Error de conteo",
+      "u": 1796354509790
+    },
+    {
+      "id": "mx8f3z87hggr",
+      "pid": "mwapl6qj7ahc",
+      "t": "a",
+      "q": -8,
+      "f": "2026-12-04T03:22:16.468Z",
+      "m": "Error de conteo",
+      "u": 1796354536471
+    },
+    {
+      "id": "mx8f52xgqmkm",
+      "pid": "mwapl6s2o0kx",
+      "t": "a",
+      "q": -56,
+      "f": "2026-12-04T03:23:07.924Z",
+      "m": "Error de conteo",
+      "u": 1796354587924
+    },
+    {
+      "id": "mx8f5jyi2f27",
+      "pid": "mwapl6qbekdq",
+      "t": "a",
+      "q": 40,
+      "f": "2026-12-04T03:23:29.994Z",
+      "m": "Error de conteo",
+      "u": 1796354609994
+    },
+    {
+      "id": "mx8f5pg9ntdq",
+      "pid": "mwapl6qbekdq",
+      "t": "a",
+      "q": -100,
+      "f": "2026-12-04T03:23:37.113Z",
+      "m": "Error de conteo",
+      "u": 1796354617114
+    },
+    {
+      "id": "mx8f5x8hle33",
+      "pid": "mwapl6qbekdq",
+      "t": "a",
+      "q": 20,
+      "f": "2026-12-04T03:23:47.201Z",
+      "m": "Error de conteo",
+      "u": 1796354627201
+    },
+    {
+      "id": "mx8f6w3rqhp1",
+      "pid": "mwapl6rgrsoe",
+      "t": "a",
+      "q": -100,
+      "f": "2026-12-04T03:24:32.391Z",
+      "m": "Error de conteo",
+      "u": 1796354672391
+    },
+    {
+      "id": "mx8f7mbwh2x3",
+      "pid": "mwapl6rgrsoe",
+      "t": "a",
+      "q": 95,
+      "f": "2026-12-04T03:25:06.380Z",
+      "m": "Error de conteo",
+      "u": 1796354706380
     }
   ],
   "compra": [
@@ -1038,52 +973,6 @@
         }
       ],
       "cod": "C000002"
-    },
-    {
-      "id": "mx4pi948vk9u",
-      "cod": "C000003",
-      "f": "2026-12-01T13:02:12.047Z",
-      "fac": "0002885",
-      "prov": "Venejugos",
-      "pid": "mwapl6qs9qeo",
-      "n": "lucky nova",
-      "cajas": 10,
-      "mon": "USD",
-      "costo": 3.04,
-      "tasa": 930,
-      "tb": 28272,
-      "pg": [
-        {
-          "src": "dol",
-          "m": 28272,
-          "mon": "USD",
-          "mo": 30.4
-        }
-      ],
-      "u": 1796130133929
-    },
-    {
-      "id": "mx4pi9h4i2yr",
-      "cod": "C000004",
-      "f": "2026-12-01T13:02:13.769Z",
-      "fac": "0002885",
-      "prov": "Venejugos",
-      "pid": "mwapl6qs9qeo",
-      "n": "lucky nova",
-      "cajas": 10,
-      "mon": "USD",
-      "costo": 3.04,
-      "tasa": 930,
-      "tb": 28272,
-      "pg": [
-        {
-          "src": "dol",
-          "m": 28272,
-          "mon": "USD",
-          "mo": 30.4
-        }
-      ],
-      "u": 1796130134392
     }
   ]
 }
