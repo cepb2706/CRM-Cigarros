@@ -1,6 +1,6 @@
 {
-  "exportado": "2026-12-05T00:16:26.165Z",
-  "pub": "2026-12-05T00:16:26.165Z",
+  "exportado": "2026-12-05T00:22:20.382Z",
+  "pub": "2026-12-05T00:22:20.382Z",
   "tomb": [
     "mwb9kip71c64",
     "mwcqs857mhlp",
@@ -46,7 +46,8 @@
     "mwb43elgh0lp",
     "mwb7vqgh746z",
     "mx8z8y4a3d3y",
-    "mx8z8y3iev56"
+    "mx8z8y3iev56",
+    "mx9nyk93ynd7"
   ],
   "alias": {
     "mway0iee4nbs": "mwapl6pmws6z",
@@ -932,6 +933,15 @@
       "f": "2026-12-05T00:16:15.532Z",
       "ref": "mx9nwmilbowd",
       "u": 1796429776169
+    },
+    {
+      "id": "mx9o37sfunjn",
+      "pid": "mwapl6ptqdrd",
+      "t": "v",
+      "q": -3,
+      "f": "2026-12-05T00:21:22.683Z",
+      "ref": "mx9o37qi2m0s",
+      "u": 1796430083631
     }
   ],
   "compra": [
